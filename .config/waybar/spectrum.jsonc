@@ -10,6 +10,7 @@
   "custom/spectrum": {
     "exec": "~/.config/waybar/scripts/desktop-spectrum.sh",
     "return-type": "json",
+    "restart-interval": 5,
     "format": "{}",
     "tooltip": false
   }
