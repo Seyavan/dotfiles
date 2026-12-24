@@ -1,5 +1,7 @@
 # dotfiles
 
+![My Arch Linux desktop](screenshots/desktop.png)
+
 My Arch Linux setup for an old Dell Latitude (6th-gen Intel, 16 GB RAM, 512 GB SSD). I wanted something simple enough for daily use, with a bit of customization along the way. The setup is inspired by [ThePrimeagen's dev environment](https://github.com/ThePrimeagen/dev).
 
 I use Hyprland, Waybar, Kitty, Zsh and Neovim. The theme is based on a sunset from southern Sri Lanka. The little cloud made of 8s in the sky reacts to audio.
