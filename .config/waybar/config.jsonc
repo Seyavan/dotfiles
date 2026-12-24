@@ -1,0 +1,40 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 30,
+  "spacing": 6,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "network", "power-profiles-daemon", "battery", "custom/power"],
+  "hyprland/workspaces": { "format": "{id}" },
+  "clock": { "format": "{:%a %d %b · %H:%M}" },
+  "network": {
+    "interval": 2,
+    "format-wifi": "{icon}  ↓ {bandwidthDownBytes}  ↑ {bandwidthUpBytes}",
+    "format-icons": ["󰤟", "󰤢", "󰤥", "󰤨"],
+    "format-ethernet": "󰈀",
+    "format-disconnected": "󰤭",
+    "tooltip-format-wifi": "{essid} ({signalStrength}%)",
+    "on-click": "kitty --class wifi-control -e nmtui"
+  },
+  "pulseaudio": {
+    "format": "{icon}",
+    "format-muted": "󰖁",
+    "format-icons": { "default": ["󰕿", "󰖀", "󰕾"] },
+    "tooltip-format": "Volume: {volume}%",
+    "on-click": "pavucontrol"
+  },
+  "power-profiles-daemon": { "format": "{icon}", "tooltip-format": "Power mode: {profile}", "format-icons": { "power-saver": "", "balanced": "", "performance": "", "default": "" } },
+  "battery": {
+    "format": "{capacity}% {icon}",
+    "format-charging": "{capacity}%  {icon}",
+    "format-full": "{capacity}% {icon}",
+    "format-icons": ["", "", "", "", ""],
+    "on-click": "~/.config/waybar/scripts/power-profile.sh"
+  },
+  "custom/power": {
+    "format": "",
+    "tooltip": false,
+    "on-click": "~/.config/waybar/scripts/power-menu.sh"
+  }
+}

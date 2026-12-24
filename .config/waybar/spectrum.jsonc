@@ -1,0 +1,16 @@
+{
+  "layer": "bottom",
+  "position": "top",
+  "exclusive": false,
+  "passthrough": true,
+  "height": 180,
+  "margin-top": 40,
+  "margin-right": 32,
+  "modules-right": ["custom/spectrum"],
+  "custom/spectrum": {
+    "exec": "~/.config/waybar/scripts/desktop-spectrum.sh",
+    "return-type": "json",
+    "format": "{}",
+    "tooltip": false
+  }
+}

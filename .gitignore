@@ -1,0 +1,9 @@
+*.bak
+*.old
+*.swp
+*before-*
+*pre-icons*
+.env
+.env.*
+.zsh_history
+__pycache__/
